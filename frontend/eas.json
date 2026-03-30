@@ -1,0 +1,14 @@
+``json
+{
+  "cli": {
+    "version": ">= 5.2.0"
+  },
+  "build": {
+    "production": {
+      "android": {
+        "buildType": "apk"
+      }
+    }
+  }
+}
+```
